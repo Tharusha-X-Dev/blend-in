@@ -2,6 +2,8 @@
 
 A tiny colour-stealth arcade game. You're a chameleon on a board of coloured leaves.
 
+**Play:** https://blend-in-49m.pages.dev/
+
 **Goal:** eat bugs to change your colour, stand on a leaf of the same colour, and fool the crow when it scans. After a successful scan the crow pecks your leaf and changes its colour — so blend again!
 
 - **Desktop:** Arrow keys / WASD to move, click the buttons, Esc = back / home, M = mute.
