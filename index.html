@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#15111f">
+<title>Blend In</title>
+<meta name="description" content="Blend In — a tiny colour-stealth arcade game. Eat bugs, match your leaf, fool the crow.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2343AC69'/><circle cx='23' cy='28' r='9' fill='%23fff'/><circle cx='41' cy='28' r='9' fill='%23fff'/><circle cx='25' cy='29' r='4' fill='%232b2233'/><circle cx='43' cy='29' r='4' fill='%232b2233'/><path d='M24 43 Q32 50 40 43' stroke='%232b2233' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<style>
+  html{height:100%;}
+  body{margin:0;height:100%;height:100dvh;background:radial-gradient(circle at 50% 30%,#2c2545,#15111f 70%);overflow:hidden;
+    overscroll-behavior:none;font-family:system-ui,'Segoe UI',Roboto,sans-serif;
+    display:flex;align-items:center;justify-content:center;}
+  #game{width:min(100vw,177.78vh);width:min(100vw,177.78dvh);aspect-ratio:16/9;height:auto;display:block;border-radius:14px;
+    box-shadow:0 24px 80px rgba(0,0,0,.55);touch-action:none;background:#fff3d6;cursor:pointer;
+    -webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;}
+  #rotate{display:none;position:fixed;inset:0;z-index:10;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;gap:10px;padding:28px;color:#FFF6E0;background:radial-gradient(circle at 50% 30%,#2c2545,#15111f 70%);}
+  #rotate .rot-icon{font-size:68px;line-height:1;color:#8ADB93;animation:rot 2.4s ease-in-out infinite;}
+  #rotate .rot-title{font-weight:800;font-size:24px;}
+  #rotate .rot-sub{font-size:15px;opacity:.78;max-width:270px;line-height:1.4;}
+  @keyframes rot{0%,20%{transform:rotate(0deg);}65%,100%{transform:rotate(-90deg);}}
+  @media (orientation: portrait) and (pointer: coarse){ #rotate{display:flex;} }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="540" aria-label="Blend In game"></canvas>
+<div id="rotate" role="status">
+  <div class="rot-icon">↻</div>
+  <div class="rot-title">Turn your phone sideways</div>
+  <div class="rot-sub">Blend In is a landscape game — rotate your device to keep playing.</div>
+</div>
+<script src="poki.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
